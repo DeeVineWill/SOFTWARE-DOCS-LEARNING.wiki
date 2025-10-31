@@ -9,8 +9,8 @@ Welcome to the SOFTWARE-DOCS-LEARNING wiki!
 
 [chukwudigolden99@gmail.com](mailto:chukwudigolden99@gmail.com)
 
-<div align="left">
-            <a href="https://www.youtube.com/watch?v=X27EhohSzcA">
-                      <img src="https://img.youtube.com/X27EhohSzcA/o.jpg"style="width:100%;">
-            </a>
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=X27EhohSzcA"> 
+		<img src="https://img.youtube.com/vi/X27EhohSzcA/0.jpg" style="width:100%;"> 
+	</a> 
 </div>
